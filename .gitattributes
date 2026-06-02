@@ -1,0 +1,10 @@
+# Normalizacion de finales de linea para evitar advertencias LF/CRLF en Git.
+* text=auto eol=lf
+*.m text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.wav binary
+*.png binary
+*.mat binary
+*.zip binary
