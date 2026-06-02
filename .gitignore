@@ -1,0 +1,21 @@
+# MATLAB temporales
+*.asv
+*.autosave
+*.m~
+*.mat
+
+# Resultados generados
+resultados/
+
+# Audios grandes de entrada/salida
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Pero conservar instrucciones de audio
+!data/README_AUDIO.txt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
